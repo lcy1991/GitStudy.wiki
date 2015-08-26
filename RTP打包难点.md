@@ -20,3 +20,5 @@ NALU头包含了NALU的类型，但是类型无法判断NALU是否属于同一�
     12         填充                        9
     13~23      保留 
     24~31      未使用  
+
+对于类型是7、8的NAL Slice Header是没有**first_mb_in_slice**这个参数的，通过first_mb_in_slice可以判断一帧的开始。
