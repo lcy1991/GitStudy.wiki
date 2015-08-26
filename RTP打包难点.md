@@ -48,3 +48,7 @@ leadingZeroBits的伪码解析，在表中的比特串栏中以0或者1表示；
 下图说明了codeNum 值对应的比特串分配。
 
 ![](http://i.imgur.com/8CgKnbi.png)
+
+如果语法元素编码为ue(v)，语法元素值等于codeNum。
+解码方法参考：
+[http://blog.csdn.net/carrotchen/article/details/5664623](http://blog.csdn.net/carrotchen/article/details/5664623 "解码方法")
